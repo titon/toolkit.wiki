@@ -1,0 +1,15 @@
+Guidelines for migrating each component:
+
+* Delete the local module.js file and all usages of MODULE.
+* Delete usage of local Component class.
+  * Use React.PureComponent or a SFC when no custom life cycles are required.
+  * Else use React.Component.
+* Prefix all components with Toolkit and remove default export.
+* Add a new default export that wraps the component with a style() call.
+  * Map all style class names to to the Sass class names.
+  * Updated component class name usage.
+  * Use classes to join them.
+* Add classNames prop type.
+* Use anonymous/fat arrow functions for event handlers.
+* Use destructuring with props.
+* Rename Sass file to style.scss.

@@ -14,4 +14,4 @@ Guidelines for migrating each component:
 * Use destructuring with props.
 * Rename Sass file to `style.scss`.
 * Remove usage of `states` (like in prop types and classes).
-* Remove `@` decorators.
+* Remove `@` decorators and replace with standard JS.

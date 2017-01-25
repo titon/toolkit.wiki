@@ -10,7 +10,7 @@ Guidelines for migrating each component:
   * Updated component class name usage.
   * Use `classes` to join them.
 * Add `classNames` prop type.
-* Use anonymous/fat arrow functions for event handlers.
+* Use anonymous/fat arrow functions for event handlers (methods with `@bind`).
 * Use destructuring with props.
 * Rename Sass file to `style.scss`.
 * Remove usage of `states` (like in prop types and classes).

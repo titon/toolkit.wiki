@@ -15,3 +15,5 @@ Guidelines for migrating each component:
 * Rename Sass file to `style.scss`.
 * Remove usage of `states` (like in prop types and classes).
 * Remove `@` decorators and replace with standard JS.
+* Write tests with Jest.
+* Add types using Flowtype.

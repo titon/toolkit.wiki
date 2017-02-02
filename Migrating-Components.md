@@ -16,4 +16,11 @@ Guidelines for migrating each component:
 * Remove usage of `states` (like in prop types and classes).
 * Remove `@` decorators and replace with standard JS.
 * Write tests with Jest.
+  * Located in "/tests".
+  * Run with `yarn run jest`.
+* Write stories using Storybook.
+  * Located in "/stories".
+  * Run with `yarn run storybook`, then go to http://localhost:9001.
 * Add types using Flowtype.
+  * Add a `types.js` file for each component.
+  * Run with `yarn run flow`.
